@@ -68,8 +68,8 @@
 
   # own modules
   custom.sing-box = {
-    enable = false;
-    fakeServerName = "bin.mossite.homes";
+    enable = true;
+    fakeServerName = "www.mossite.homes";
   };
 
   system.stateVersion = "26.05";
