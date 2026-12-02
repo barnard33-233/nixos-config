@@ -20,6 +20,7 @@ in
 
     # im
     telegram-desktop
+    zoom-us
 
     zotero
 
